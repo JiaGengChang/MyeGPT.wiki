@@ -2,8 +2,8 @@ Welcome to the MyeGPT wiki!
 
 This wiki covers the following topics:
 
-* Site navigation
-* Types of messages
+* [App layout](https://github.com/JiaGengChang/MyeGPT/wiki/App%20layout/)
+* [Message types](https://github.com/JiaGengChang/MyeGPT/wiki/Message%20types/)
 * Prompting tips
 * Troubleshooting
 
