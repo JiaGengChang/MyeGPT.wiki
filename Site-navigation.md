@@ -1,0 +1,22 @@
+## App page
+### Legend
+(refer to the purple numbers 1-11 in desktop UI and mobile UI)
+1. Chat input textbox
+2. Send message button. If button is loading, it means messages cannot be sent at that moment.
+3. Conversation history appears here. Blue = AI message, orange = your message
+4. Username. Clicking on your username will reveal the email and text embedding algorithm
+5. LLM model name
+6. Delete account
+7. Delete conversation history. Useful for troubleshooting "context length exceeded" error.
+8. Repair AI. Deletes tool messages that were sent but did not receive results. Useful for troubleshooting "system message" error.
+9. Print usage costs for current session
+10. Log out
+11. Mobile only. Drop-down icon. Click to toggle hide/reveal.
+
+### Desktop interface
+<img width="2000" height="auto" alt="Desktop UI layout" src="https://github.com/user-attachments/assets/e1c3c42c-cf57-4501-93a9-19282f8c9845" />
+
+### Mobile interface 
+<img width="2809" height="auto" alt="Mobile UI layout" src="https://github.com/user-attachments/assets/ebd27e8f-3403-4f28-8f39-6b892039a848" />
+
+Current as of 20 Feb, 2026
