@@ -31,8 +31,10 @@ This occurs when the agent responds with a message that is unexpected. Typically
 
 
 ### Messages 1-5
+<img width="1920" height="auto" alt="message-types-1" src="https://github.com/user-attachments/assets/5bd37ab9-00ad-4c11-a852-478c9d941ee2" />
 
-<img width="2400" height="auto" alt="Message types 1 to 5" src="https://github.com/user-attachments/assets/62c502f1-c77b-4f39-bc42-b767cc55e3cc" />
+
+<img width="1920" height="auto" alt="message-types-2" src="https://github.com/user-attachments/assets/3961a467-3f2a-4c33-a1ac-2e6086f65b79" />
 
 
 ### Messages types 6 & 7
