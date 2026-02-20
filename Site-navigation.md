@@ -1,3 +1,4 @@
+Current as of 20 Feb, 2026
 ## App page
 ### Legend
 (refer to the purple numbers 1-11 in desktop UI and mobile UI)
@@ -14,9 +15,21 @@
 11. Mobile only. Drop-down icon. Click to toggle hide/reveal.
 
 ### Desktop interface
-<img width="2000" height="auto" alt="Desktop UI layout" src="https://github.com/user-attachments/assets/e1c3c42c-cf57-4501-93a9-19282f8c9845" />
+<img width="1080" height="auto" alt="Desktop UI layout" src="https://github.com/user-attachments/assets/e1c3c42c-cf57-4501-93a9-19282f8c9845" />
 
 ### Mobile interface 
-<img width="2809" height="auto" alt="Mobile UI layout" src="https://github.com/user-attachments/assets/ebd27e8f-3403-4f28-8f39-6b892039a848" />
+Mobile UI is triggered when device width <768px
+<img width="1080" height="auto" alt="Mobile UI layout" src="https://github.com/user-attachments/assets/ebd27e8f-3403-4f28-8f39-6b892039a848" />
 
-Current as of 20 Feb, 2026
+### 9. Print usage cost
+
+<img width="1080" height="auto" alt="print usage cost" src="https://github.com/user-attachments/assets/9c884d02-5852-47ca-89ab-a92c089f7080" />
+
+12. Accumulated cost for this session. Input, user message; output, AI message.
+13. Accumulated LLM-tokens consumed for this session
+
+These metrics reset to 0 after you log out.
+
+### 4. Username
+Double clicking on the username will toggle this tray. You can see the text-embedding algorithm and your email.
+<img width="1080" height="auto" alt="hidden info toggle" src="https://github.com/user-attachments/assets/f8124eaf-b264-4cbc-887e-a46e1922e4c0" />
