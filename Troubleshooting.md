@@ -26,7 +26,7 @@ This page describes the common errors encountered and what to do.
 > * Issue: The token has expired after 2 hours of logging in. 
 > * Solution: Need to log out and log in to get a new token. If it still doesn't work, the app is down.
 
-# 500
+# Internal Server Error
 > Error 500: Internal Server Error
 > * The app is down. There is no solution but to contact admin.
 
