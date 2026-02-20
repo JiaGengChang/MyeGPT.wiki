@@ -28,8 +28,9 @@ Mobile UI is triggered when device width <768px
 12. Accumulated cost for this session. Input, user message; output, AI message.
 13. Accumulated LLM-tokens consumed for this session
 
-These metrics reset to 0 after you log out.
+These metrics reset to 0 after you log out. The input cost starts at $0.03 because of the system prompt, which also counts as user input.
 
 ### 4. Username
 Double clicking on the username will toggle this tray. You can see the text-embedding algorithm and your email.
-<img width="1080" height="auto" alt="hidden info toggle" src="https://github.com/user-attachments/assets/f8124eaf-b264-4cbc-887e-a46e1922e4c0" />
+<img width="1080" height="auto" alt="wiki-hidden-info" src="https://github.com/user-attachments/assets/d3507b4c-c983-4e8b-a6c3-f835aae7ca47" />
+
