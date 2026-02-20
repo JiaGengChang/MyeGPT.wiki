@@ -1,0 +1,29 @@
+# Message types
+
+1. 🤖 Greeting message from AI
+This is a greeting from the AI that you receive when you first log in. Prior to this, the AI had been given a system prompt.
+
+2. User query/command
+User queries are flushed against the right-hand side and are orange colored. Here you can prompt the agent to do things, re-run, or confirm instructions. Abuse it like you would your bioinformaticians.
+
+3. 🤖 Tool call
+The agent sends an instruction to a tool. The contents of the instructions (if any) are inside the code block. 
+Tool calls have the 
+
+4. 🛠️ Tool result
+The tool responds with the result. The type of result depends on the tool called. It can be a code block, a document, or a graph with links to download.
+
+5. 🤖 AI answer
+This is the final message from the agent. When this message appears, the user is able to continue prompting.
+
+6. System message
+This is injected into the conversation when the user operates the command buttons e.g., Usage cost, Erase memory, Repair AI. System messages have a transparent background color and are not part of the conversation history. The AI is not aware of these messages.
+
+7. ⁉️ Exceptions
+This occurs when the agent responds with a message that is unexpected. Typically the error is "context length exceeded", or "unparsed tool message". Refer to troubleshooting.
+
+
+<img width="2400" height="auto" alt="Message types 1 to 5" src="https://github.com/user-attachments/assets/62c502f1-c77b-4f39-bc42-b767cc55e3cc" />
+
+<img width="1920" height="auto" alt="Message types 6 & 7" src="https://github.com/user-attachments/assets/7d8af8fe-26f8-4c86-9bb2-f868e40472e5" />
+
