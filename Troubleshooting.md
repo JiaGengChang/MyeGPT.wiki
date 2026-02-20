@@ -30,6 +30,14 @@ This page describes the common errors encountered and what to do.
 > Error 500: Internal Server Error
 > * The app is down. There is no solution but to contact admin.
 
+# Rate limit exceeded
+> * Issue: Too many requests sent to LLM provider e.g. OpenAI. 
+> * Solution: Wait a while before trying again.
+
+# Budget exceeded
+> * Issue: The billing account associated with the LLM API key is out of credits. 
+> * Solution: Contact admin to recharge credits in dev platform.
+
 # Other errors
 > `Initialization error: the connection is closed`
 > * Issue: app needs to reload. Contact admin
