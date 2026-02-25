@@ -10,7 +10,7 @@ This page describes the common errors encountered and what to do.
 # Context length exceeded 
 
 > `⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 328508 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}`
-> Issue: the previous tool call generated a large amount of text which overloaded the capacity of the LLM.
+> * Issue: the previous tool call generated a large amount of text which overloaded the capacity of the LLM.
 > * Solution: "Erase memory" and reload page.
 
 # No ToolMessage
