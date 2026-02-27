@@ -5,7 +5,7 @@ This page describes the common errors encountered and what to do.
 # No 'usage_metadata'
 > `⁉️ Unexpected message: 'State' object has no attribute 'usage_metadata'`
 > * Issue: unknown, but happens to new accounts
-> * Solution: "Erase memory" and reload page
+> * Solution: "Erase memory" and reload the 'app' page
 
 # Context length exceeded 
 
@@ -16,7 +16,7 @@ This page describes the common errors encountered and what to do.
 # No ToolMessage
 > `⁉️ Unexpected message: Found AIMessages with tool_calls that do not have a corresponding ToolMessage. Here are the first few of those tool calls: [{'name':'...]. Every tool call (LLM requesting to call a tool) in the message history MUST have a corresponding ToolMessage (result of a tool invocation to return to the LLM) - this is required by most LLM providers. For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CHAT_HISTORY`
 > * Issue: previous session was interrupted during a tool call. The model's conversation history is now in an invalid state and must be repaired by deleting the unanswered tool call from the history.
-> * Solution: Click "Repair AI" and reload page
+> * Solution: Click "Repair AI" and reload the 'app' page
 
 # psycopg.errors
 > `⁉️ Unexpected message: (psycopg.errors.AdminShutdown) terminating connection due to administrator command [SQL: SELECT ...] [parameters: {'table_name': ..., 'schema_name': ...}] (Background on this error at: https://sqlalche.me/e/20/e3q8)`
