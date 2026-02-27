@@ -11,7 +11,7 @@ This page describes the common errors encountered and what to do.
 
 > `⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Input tokens exceed the configured limit of 272000 tokens. Your messages resulted in 328508 tokens. Please reduce the length of the messages.', 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}`
 > * Issue: the previous tool call generated a large amount of text which overloaded the capacity of the LLM.
-> * Solution: "Erase memory" and reload page.
+> * Solution: First, log out and sign-in again. Repeat your query. If it still fails, only then do you click "Erase memory" and reload the 'app' page.
 
 # No ToolMessage
 > `⁉️ Unexpected message: Found AIMessages with tool_calls that do not have a corresponding ToolMessage. Here are the first few of those tool calls: [{'name':'...]. Every tool call (LLM requesting to call a tool) in the message history MUST have a corresponding ToolMessage (result of a tool invocation to return to the LLM) - this is required by most LLM providers. For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CHAT_HISTORY`
