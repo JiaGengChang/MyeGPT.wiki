@@ -39,10 +39,12 @@ This page describes the common errors encountered and what to do.
 > * Issue: The billing account associated with the LLM API key is out of credits. 
 > * Solution: Contact admin to recharge credits in dev platform.
 
-# Other errors
+# Server crash
 > `Initialization error: the connection is closed`
 > * Issue: app needs to reload. Contact admin
-> `⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_prompt'}}`
+
+# OpenAI error
+`⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_prompt'}}`
 > * Issue: unknown 
 > * Solution: Tell the agent to continue and it should be fine
 
