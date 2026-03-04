@@ -43,8 +43,12 @@ This page describes the common errors encountered and what to do.
 > `Initialization error: the connection is closed`
 > * Issue: app needs to reload. Contact admin
 
-# OpenAI error
+# Error 400
 `⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_prompt'}}`
 > * Issue: unknown 
 > * Solution: Tell the agent to continue and it should be fine
 
+# Error 400
+`Unexpected message: Error code: 400 - {'error': {'message': "Invalid 'messages': array too long. Expected an array with maximum length 16384, but got an array with length 16856 instead.", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'array_above_max_length'}}`
+> * Issue: unknown 
+> * Issue: Refresh the app page and continue on
