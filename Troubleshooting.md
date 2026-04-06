@@ -1,10 +1,10 @@
-Current as of 20 Feb 2026
+Current as of 6 Apr 2026
 
 This page describes the common errors encountered and what to do.
 
 # No 'usage_metadata'
 > `⁉️ Unexpected message: 'State' object has no attribute 'usage_metadata'`
-> * Issue: unknown, but happens to new accounts
+> * Issue: unknown, but happens to new accounts and after crash recoveries
 > * Solution: "Erase memory" and reload the 'app' page
 
 # Context length exceeded 
@@ -42,6 +42,10 @@ This page describes the common errors encountered and what to do.
 # Server crash
 > `Initialization error: the connection is closed`
 > * Issue: app needs to reload. Contact admin
+
+# Error 503
+> `upstream connect error or disconnect/reset before headers. reset reason: connection failure`
+> * Issue: Unknown. Need to contact admin to restart server.
 
 # Error 400
 > `⁉️ Unexpected message: Error code: 400 - {'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_prompt'}}`
